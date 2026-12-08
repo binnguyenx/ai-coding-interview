@@ -1,0 +1,9 @@
+[project]
+name = "tradebook"
+version = "0.4.2"
+description = "Intraday trade ledger and position reporting"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
